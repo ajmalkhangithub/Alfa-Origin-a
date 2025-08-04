@@ -1,0 +1,81 @@
+.image-group{
+    display: flex;
+    margin: 10px 45%;
+    padding: 10px;
+    
+
+}
+.image-group img{
+    width: 120px;
+}
+.group-section h3{
+    text-align: center;
+}
+.group-para{
+    text-align: center;
+    color: darkgray;
+    font-size: 16px;
+    margin-top: 10px;
+}
+/* .group-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    position: absolute; 
+    
+ }  */
+/* .grp-btn{
+     padding: 20px 20px;
+     width: 150px;
+}
+
+.group-circle{
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #7392f7;
+    text-align: center;
+    right: 10px;
+    margin-right: 10px;
+    top: 5px;
+} */
+
+.group-btn {
+  /* Optional wrapper styling */
+  display: flex;
+  justify-content: center; /* center on page if needed */
+  margin-top: 20px;
+}
+
+.grp-btn {
+  /* position: relative; */
+  padding: 10px 20px;
+  background-color: #7392f7;;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  width: 130px;
+  padding: 16px 20px;
+  font-weight: 300;
+  font-size: 16px;
+  cursor: pointer;
+  overflow: visible; /* ensures badge is visible outside */
+}
+
+.grp-hr{
+    width: 80%;
+    height: 2px;
+    background-color: darkgray;
+    
+    margin: 20px 20%;
+}
+.grp-para{
+    text-align: center;
+    color: black;
+}
+
+.sea{
+    font-weight: bold;
+}

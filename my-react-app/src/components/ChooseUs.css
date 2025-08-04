@@ -1,0 +1,61 @@
+.section-choose h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 1rem;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+.section-choose{
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.card-container {
+  width: 100%;
+  max-width: 300px;
+  background-color: #fff;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 0;/* Important */
+  border: 1px solid darkgray;
+
+
+}
+.card1{
+    width: 200px;
+    padding: 10px 0px;
+}
+
+ .image{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-left:90px ;
+    background-color: #ede7dd;
+}
+.h4{
+    margin-left: 10px;
+    color:  #7392f7;
+    margin-top: 5px;
+    text-align: center;
+}
+.p2 {
+  font-size: 13px;
+  color: #555;
+  width: 200px;
+  margin-top: 5px;
+}
+.para{
+    font-size: 16px;
+    font-family: sans-serif;
+    margin-top: 5px;
+    margin-left: 30px;
+    color: darkgray;
+}
+.choose-card{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}

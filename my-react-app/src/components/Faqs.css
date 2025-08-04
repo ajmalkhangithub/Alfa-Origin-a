@@ -1,0 +1,48 @@
+.faq-main-section h1{
+     font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 1rem;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+.faq-main-section{
+    background-color: #ffffff;
+    padding: 20px;
+}
+.faq-content{
+    margin:10px 20%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+.faq-answer{
+  color: #555;
+  font-style: italic;
+  margin-top: 10px;
+}
+.faq-content1{
+    font-size: 20px;
+    font-weight: bold;
+   color: black;
+   background-color: white;
+}
+.para-faq{
+    font-size: 16px;
+    font-weight: 300;
+    color: black;
+
+}
+.parata{
+    color: darkgrey;
+    font-size: 15px;
+    text-align: center;
+    margin:10px 20%;
+}
+.hr-faq{
+    /* width: 80%; */
+    background-color: darkgray;
+    height: 2px;
+    /* margin: 10px 20%; */
+    margin:10px 20%;
+}

@@ -1,0 +1,70 @@
+.section-trusted h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 1rem;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+.section-trusted{
+  background-color: #fdfeff;
+  padding: 15px;
+}
+.section-trust{
+  display: flex;
+   flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+.card2{
+  background-color: #f7f7f7;
+}
+.trusted-section-card {
+  width: 300px;
+  border: 1px solid #ccc;
+  padding: 16px;
+  margin: 16px 0;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  background-color: #fff;
+}
+
+.c-image {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.card-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.card-rating {
+  font-size: 1rem;
+  color: gold;
+  margin-top: 4px;
+}
+
+.card-description {
+  font-size: 12px;
+  color: #555;
+  margin-top: 12px;
+  line-height: 1.5;
+  width: 200px;
+}

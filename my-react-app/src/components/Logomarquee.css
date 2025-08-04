@@ -1,0 +1,23 @@
+.logomarquee{
+    background-color: #f5faff;
+    width: 100%;
+    height: 100px;
+
+}
+.marquee {
+    display: flex;
+    overflow: hidden;
+    white-space: nowrap;
+    /* margin-top: 20px; */
+    animation: marquee 10s linear infinite;
+}
+
+.marquee span {
+    padding: 0 2rem;
+    margin-top: 30px;
+}
+
+@keyframes marquee {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
